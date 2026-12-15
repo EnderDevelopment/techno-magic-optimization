@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "enderforge:flux_wand_recipe"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "  C",
+      " S ",
+      "S  "
+    ],
+    "key": {
+      "C": "enderforge:arcane_crystal",
+      "S": "minecraft:blaze_rod"
+    },
+    "result": {
+      "item": "enderforge:flux_wand",
+      "count": 1
+    }
+  }
+}

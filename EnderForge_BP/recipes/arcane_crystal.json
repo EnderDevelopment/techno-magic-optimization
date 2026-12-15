@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "enderforge:arcane_crystal_recipe"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "DED",
+      "EAE",
+      "DED"
+    ],
+    "key": {
+      "D": "minecraft:diamond",
+      "E": "minecraft:ender_eye",
+      "A": "minecraft:amethyst_shard"
+    },
+    "result": {
+      "item": "enderforge:arcane_crystal",
+      "count": 2
+    }
+  }
+}

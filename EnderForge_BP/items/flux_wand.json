@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "enderforge:flux_wand",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "enderforge_flux_wand",
+      "minecraft:display_name": {
+        "value": "Flux Wand"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hover_text_color": "light_purple",
+      "minecraft:glint": true,
+      "minecraft:cooldown": {
+        "category": "enderforge_wand",
+        "duration": 3
+      },
+      "minecraft:use_modifiers": {
+        "use_duration": 999999,
+        "movement_modifier": 1.0
+      }
+    }
+  }
+}
